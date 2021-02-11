@@ -1,4 +1,6 @@
-# Bienvenue sur la documentation de [[PLANOPS Maps|https://maps.plan-ops.fr]] [Français]
+# PLANOPS Maps
+
+## Bienvenue sur la documentation de [[PLANOPS Maps|https://maps.plan-ops.fr]] [Français]
 
 * [[Créer et modifier une carte|createmap-fr]]
 * [[Partager une carte|share-fr]]
@@ -6,7 +8,7 @@
 * [[Référence rapide APP-6D|app6d-fr]]
 * [[A propos|about-fr]]
 
-# Welcome on [[PLANOPS Maps|https://maps.plan-ops.fr]] documentation [English]
+## Welcome on [[PLANOPS Maps|https://maps.plan-ops.fr]] documentation [English]
 
 * [[Create and edit a map|createmap-en]]
 * [[Share a map|share-en]]
