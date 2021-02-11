@@ -1,6 +1,6 @@
 # PLANOPS Maps
 
-plan-ops.fr : [PLANOPS](https://plan-ops.fr/) - [PLANOPS Maps](https://maps.plan-ops.fr/) - [cTAB IRL](https://ctab.plan-ops.fr/) - [cTab+](https://github.com/jetelain/cTab)
+plan-ops.fr : [PLANOPS](https://plan-ops.fr/) - [PLANOPS Maps](https://maps.plan-ops.fr/) - [cTab IRL](https://ctab.plan-ops.fr/) - [cTab+](https://github.com/jetelain/cTab)
 
 ## Bienvenue sur la documentation de [[PLANOPS Maps|https://maps.plan-ops.fr]] [Français]
 
