@@ -1,5 +1,7 @@
 # PLANOPS Maps
 
+Plateforme plan-ops.fr : [Événements PLANOPS](https://plan-ops.fr/) - [cTAB IRL](https://ctab.plan-ops.fr/) - [cTab+](https://github.com/jetelain/cTab)
+
 ## Bienvenue sur la documentation de [[PLANOPS Maps|https://maps.plan-ops.fr]] [Français]
 
 * [[Créer et modifier une carte|createmap-fr]]
