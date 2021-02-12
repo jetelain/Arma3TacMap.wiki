@@ -10,6 +10,8 @@ plan-ops.fr : [PLANOPS](https://plan-ops.fr/) - [PLANOPS Maps](https://maps.plan
 * [[Référence rapide APP-6D|app6d-fr]]
 * [[A propos|about-fr]]
 
+* [Pour demander l'ajout d'une carte, faites une demande sur Arma3Map](https://github.com/jetelain/Arma3Map/issues/new)
+
 ## Welcome on [[PLANOPS Maps|https://maps.plan-ops.fr]] documentation [English]
 
 * [[Create and edit a map|createmap-en]]
@@ -17,3 +19,5 @@ plan-ops.fr : [PLANOPS](https://plan-ops.fr/) - [PLANOPS Maps](https://maps.plan
 * [[Export a map|export-fr]]
 * [[APP-6D quick reference|app6d-en]]
 * [[About|about-en]]
+
+* [To ask for a new map, create an issue on Arma3Map](https://github.com/jetelain/Arma3Map/issues/new)
