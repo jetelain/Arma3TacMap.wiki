@@ -2,6 +2,8 @@
 
 plan-ops.fr : [PLANOPS](https://plan-ops.fr/) - [PLANOPS Maps](https://maps.plan-ops.fr/) - [cTab IRL](https://ctab.plan-ops.fr/) - [cTab+](https://github.com/jetelain/cTab)
 
+Service proposé par le [1er GTD](https://www.1ergtd-reality.fr/)
+
 ## Bienvenue sur la documentation de [[PLANOPS Maps|https://maps.plan-ops.fr]] [Français]
 
 Utilisation de PLANOPS Maps
