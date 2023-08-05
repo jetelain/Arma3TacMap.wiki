@@ -15,6 +15,7 @@ Utilisation de PLANOPS Maps
 
 Assistance et demandes d'évolution
 * [Pour demander l'ajout d'une carte, faites une demande sur Arma3Map](https://github.com/jetelain/Arma3Map/issues/new)
+* [Contactez moi sur Discord](https://discord.gg/NJhz4kD9qC) sur le canal maps-planops
 
 ## Welcome on [[PLANOPS Maps|https://maps.plan-ops.fr]] documentation [English]
 
@@ -27,3 +28,4 @@ Usage of PLANOPS Maps
 
 Assistance and evolution requests
 * [To ask for a new map, create an issue on Arma3Map](https://github.com/jetelain/Arma3Map/issues/new)
+* [Contact me on Discord](https://discord.gg/NJhz4kD9qC) on channel maps-planops
